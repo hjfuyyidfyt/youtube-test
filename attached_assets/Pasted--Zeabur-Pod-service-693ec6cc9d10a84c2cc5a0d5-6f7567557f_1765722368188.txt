@@ -1,0 +1,63 @@
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Pulled: Successfully pulled image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec6cc50859f2286337094" in 369ms (369ms including waiting). Image size: 469964048 bytes.
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Created: Created container: youtube-test
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Started: Started container youtube-test
+
+Hello from repl-nix-workspace!
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Pulling: Pulling image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec6cc50859f2286337094"
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Pulled: Successfully pulled image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec6cc50859f2286337094" in 245ms (245ms including waiting). Image size: 469964048 bytes.
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Created: Created container: youtube-test
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Started: Started container youtube-test
+
+Hello from repl-nix-workspace!
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Pulling: Pulling image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec6cc50859f2286337094"
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Pulled: Successfully pulled image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec6cc50859f2286337094" in 278ms (278ms including waiting). Image size: 469964048 bytes.
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Created: Created container: youtube-test
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Started: Started container youtube-test
+
+Hello from repl-nix-workspace!
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Pulling: Pulling image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec6cc50859f2286337094"
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Pulled: Successfully pulled image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec6cc50859f2286337094" in 340ms (340ms including waiting). Image size: 469964048 bytes.
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Created: Created container: youtube-test
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - Started: Started container youtube-test
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-6f7567557f-8x6jq_environment-693ec6b4651a7da36f3af3b0(dd5f1ee5-2a44-466c-9e39-ac905737d265)
+
+Hello from repl-nix-workspace!

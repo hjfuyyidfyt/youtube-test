@@ -1,0 +1,23 @@
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - NotTriggerScaleUp: pod didn't trigger scale-up: 
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - Pulling: Pulling image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec9c950859f2286337124"
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - Pulled: Successfully pulled image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec9c950859f2286337124" in 1m35.117s (1m35.117s including waiting). Image size: 469964032 bytes.
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - Created: Created container: youtube-test
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - Started: Started container youtube-test
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - Pulling: Pulling image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec9c950859f2286337124"
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - Pulled: Successfully pulled image "registry-oci.zeabur.cloud/e-693ec6b4651a7da36f3af3b0/s-693ec6cc9d10a84c2cc5a0d5:d-693ec9c950859f2286337124" in 406ms (406ms including waiting). Image size: 469964032 bytes.
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - Created: Created container: youtube-test
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - Started: Started container youtube-test
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f_environment-693ec6b4651a7da36f3af3b0(b2fb4914-528b-46df-a418-d68f5b08c736)
+
+[Zeabur] Pod/service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f - BackOff: Back-off restarting failed container youtube-test in pod service-693ec6cc9d10a84c2cc5a0d5-ccb5fd9b9-gdq6f_environment-693ec6b4651a7da36f3af3b0(b2fb4914-528b-46df-a418-d68f5b08c736)
+
+Hello from repl-nix-workspace!
